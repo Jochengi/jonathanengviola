@@ -48,6 +48,7 @@ a {
 .sub-body {
   display: flex;
   flex-direction: column;
+  justify-content: center;
   gap: 8px;
 }
 
@@ -65,9 +66,9 @@ button {
 }
 
 .main-image {
-  width: 3000px;
-  height: 200px;
-  object-fit: stretch;
+  width: 500px;
+  height: 500px;
+  object-fit: contain;
   margin: 0;
   padding: 0;
 }
